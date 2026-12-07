@@ -1,0 +1,9 @@
+min2phase.js
+Copyright (C) 2023 Shuang Chen
+Source: https://github.com/cs0x7f/min2phase.js
+Revision: 0ba83a6177d816f72af1a45c9015349da597456a
+The upstream source is included unchanged in vendor/min2phase.js.
+Upstream GPLv3 licence is included in vendor/LICENSE.
+
+Integration and deterministic search budget: 2026 Dika211-up.
+This distribution is licensed GPL-3.0-only.
